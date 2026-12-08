@@ -145,145 +145,70 @@ ul {
   background: #8295ff; /* Color azul lavanda para las líneas */
 }
 
-/* Contenedor principal de la sección de contacto */
-.contacto-seccion {
-  background: rgba(18, 12, 20, 0.85); /* Fondo oscuro semitransparente acorde a la página */
-  color: #f2e4e8; /* Color blanco rosado para los textos internos */
-  padding: 25px 20px; /* Espacio interno: 25px arriba/abajo y 20px a los lados */
-  border-radius: 15px; /* Redondea las esquinas 15px */
-  border: 2px solid #52c7be; /* Borde turquesa igual al de los encabezados h3 */
-  box-shadow: 2px 4px 15px #222; /* Sombra exterior oscura */
-  margin: 25px auto; /* 25px de separación vertical y centrado horizontal */
-  max-width: 800px; /* Ancho máximo de 800px para que no se estire demasiado en pantallas grandes */
-  text-align: left; /* Alinea los textos del formulario a la izquierda */
-  box-sizing: border-box; /* Incluye bordes y padding dentro del ancho total */
-}
-
-/* Regla de caja para todos los elementos internos del formulario */
-.contacto-seccion * {
-  box-sizing: border-box; /* Asegura que ningún campo interno se salga del recuadro */
-}
-
-/* Título "¡Contactanos!" del formulario */
-.titulo-contacto {
-  text-align: center; /* Centra el título "¡Contactanos!" */
-  font-size: 22px; /* Tamaño de letra destacado */
-  margin-top: 0; /* Quita margen superior extra */
-  margin-bottom: 10px; /* Separa 10px del subtítulo */
-  color: #d9eddc; /* Color verde muy claro igual al de los títulos principales */
-  letter-spacing: 1px; /* Espaciado ligero entre letras */
-  text-transform: uppercase; /* Convierte el título a mayúsculas */
-}
-
-/* Subtítulo del formulario (sobrescribe el estilo general de 'p') */
-p.subtitulo-contacto {
-  background: transparent; /* Quita el fondo negro semitransparente de los párrafos comunes */
-  padding: 0; /* Quita el relleno interno */
-  margin: 0 0 18px 0; /* Deja 18px de espacio abajo antes de los campos */
-  font-size: 16px; /* Tamaño de letra cómodo */
-  color: #d9c4c4; /* Color rosado claro */
-  text-align: center; /* Centra el texto */
-}
-
-/* Estructura en columna del formulario */
-.contacto-form {
-  display: flex; /* Activa Flexbox para apilar los elementos del formulario */
-  flex-direction: column; /* Ordena los campos uno debajo del otro en columna */
-  gap: 14px; /* Espacio uniforme de 14px entre cada fila del formulario */
-}
-
-/* Fila superior para Nombre y Correo */
-.fila-doble {
-  display: flex; /* Pone Nombre y Correo electrónico uno al lado del otro */
-  gap: 14px; /* Separación de 14px entre ambos campos */
-}
-
-/* Distribución equitativa de los inputs en la fila doble */
-.fila-doble input {
-  flex: 1; /* Hace que ambos campos ocupen exactamente el mismo ancho (50% y 50%) */
-}
-
-/* Estilo de los campos de texto, correo y área de mensaje */
-.contacto-form input[type="text"],
-.contacto-form input[type="email"],
-.contacto-form textarea {
-  width: 100%; /* Ocupa todo el ancho disponible de su contenedor */
-  background-color: #e6e0e9; /* Fondo claro para contrastar con el formulario oscuro */
-  border: 1px solid #8295ff; /* Borde azul lavanda sutil */
-  border-radius: 8px; /* Redondea las esquinas de los cuadros de texto */
-  padding: 12px 15px; /* Espacio interno cómodo para escribir */
-  font-size: 15px; /* Tamaño del texto que escribe el usuario */
-  color: #1f1624; /* Color oscuro para que el texto escrito se lea con claridad */
-  font-family: 'Segoe UI', Roboto, sans-serif; /* Tipografía limpia para lectura */
-  outline: none; /* Quita el borde azul por defecto del navegador al hacer clic */
-}
-
-/* Estilo cuando el usuario hace clic dentro de un campo para escribir */
-.contacto-form input:focus,
-.contacto-form textarea:focus {
-  border-color: #52c7be; /* Cambia el borde a turquesa cuando el usuario está escribiendo */
-  background-color: #ffffff; /* Ilumina el fondo a blanco puro al seleccionarlo */
-}
-
-/* Color de los textos guía dentro de los campos vacíos */
-.contacto-form input::placeholder,
-.contacto-form textarea::placeholder {
-  color: #5e5066; /* Color gris violáceo para los textos guía ("Nombre", "Mensaje", etc.) */
-}
-
-/* Control de redimensionado del cuadro de mensaje */
-.contacto-form textarea {
-  resize: vertical; /* Permite agrandar el cuadro de mensaje solo hacia abajo (no hacia los costados) */
-}
-
-/* Contenedor de la casilla de verificación y texto legal */
-.checkbox-label {
-  display: flex; /* Alinea la casilla de tilde junto al texto legal */
-  align-items: flex-start; /* Alinea la casilla arriba con el primer renglón del texto */
-  gap: 10px; /* Separación entre la casilla y el texto */
-  font-size: 13px; /* Tamaño de letra discreto para condiciones legales */
-  line-height: 1.4; /* Espacio entre renglones */
-  color: #d9c4c4; /* Color rosado claro */
-  cursor: pointer; /* Muestra la manito al pasar el cursor sobre el texto */
-}
-
-/* Estilo de la casilla de tilde (checkbox) */
-.checkbox-label input[type="checkbox"] {
-  margin-top: 3px; /* Ajusta verticalmente la casilla para que quede pareja con la primera línea */
-  accent-color: #52c7be; /* Pinta de color turquesa el tilde al marcarlo */
-}
-
-/* Enlace de Política de privacidad */
-.checkbox-label a {
-  color: #75dbe1; /* Color celeste para el enlace de Política de privacidad */
-  text-decoration: underline; /* Subraya el enlace para indicar que es clickeable */
-}
-
-/* Botón de enviar consulta */
-.btn-enviar {
-  align-self: center; /* Centra el botón horizontalmente dentro del formulario */
-  background: rgba(229, 33, 122, 0.85); /* Fondo fucsia semitransparente */
-  color: #f1e4e4; /* Color blanco rosado para las letras */
-  border: 1px solid #ffc5f0; /* Borde rosa claro */
-  border-radius: 10px; /* Redondea las esquinas 10px */
-  padding: 12px 28px; /* Tamaño del botón: 12px vertical y 28px horizontal */
-  font-size: 15px; /* Tamaño de letra del botón */
-  font-weight: 600; /* Grosor seminegrita */
+/* Botón de contacto */
+.contacto {
+  display: block; /* Permite aplicar ancho fijo y centrar con margin auto */
+  width: 210px; /* Ancho del botón para que el texto entre cómodo */
+  margin: 30px auto; /* 30px arriba/abajo y centrado horizontal */
+  padding: 10px 5px; /* Espacio interno vertical y horizontal del botón */
+  background: rgba(229, 33, 122, 0.76); /* Fondo violeta/fucsia semitransparente */
+  color: #f1e4e4; /* Color blanco rosado para el texto */
+  text-align: center; /* Centra el texto dentro del botón */
+  text-decoration: none; /* Quita el subrayado del enlace */
+  font-family: 'Montserrat', sans-serif; /* Tipografía moderna y firme para llamadas a la acción */
+  font-size: 14px; /* Tamaño de letra del botón */
+  font-weight: 600; /* Grosor seminegrita para resaltar el texto */
   letter-spacing: 0.5px; /* Ligera separación entre letras */
-  cursor: pointer; /* Muestra la manito al pasar por encima */
-  margin-top: 6px; /* Pequeña separación superior */
-  transition: background-color 0.2s ease, transform 0.1s ease; /* Suaviza la animación al pasar el mouse */
+  border-radius: 10px; /* Redondea las esquinas 10px */
+  box-shadow: 2px 4px 10px #b6a0a0; /* Sombra exterior clara */
+  transition: background 0.3s ease; /* Suaviza el cambio de color al pasar el mouse */
 }
 
-/* Efecto interactivo al pasar el mouse sobre el botón de enviar */
-.btn-enviar:hover {
-  background: rgba(229, 33, 122, 1); /* Intensifica el color fucsia al pasar el cursor */
-  transform: scale(1.02); /* Agranda muy sutilmente el botón para dar efecto interactivo */
+/* Efecto al pasar el cursor por encima del botón */
+.contacto:hover {
+  background: rgba(12, 235, 38, 0.72); /* Cambia el fondo a verde brillante */
 }
 
-/* Ajuste del formulario para celulares (pantallas menores a 600px) */
+/* Enlaces de cada producto en las listas */
+.enlace-producto {
+  color: #eadaec; /* Color casi blanco para los nombres de productos */
+  font-weight: 600; /* Resalta el nombre del producto frente al resto del texto */
+  text-decoration: none; /* Quita el subrayado automático */
+  transition: color 0.2s ease; /* Suaviza el cambio de color */
+  border: 1px solid #2893bf; /* Borde sólido de 1px color azul */
+  border-radius: 8px; /* Redondea las esquinas 8px */
+  padding: 3px 8px; /* 3px de espacio arriba/abajo y 8px a los lados */
+}
+
+/* Efecto al pasar el cursor sobre el enlace del producto */
+.enlace-producto:hover {
+  color: #32e75c; /* Cambia el texto a verde brillante para dar respuesta visual */
+}
+
+/* =========================================
+   ADAPTACIÓN PARA CELULARES (MÓVILES)
+   ========================================= */
 @media (max-width: 600px) {
-  .fila-doble {
-    flex-direction: column; /* Apila Nombre arriba y Correo abajo en pantallas chicas */
+  
+  body {
+    margin: 2px; /* Reduce el margen exterior en pantallas pequeñas */
+    padding: 2px; /* Reduce el espacio interno */
+    background-attachment: scroll; /* Evita fallos de zoom en fondos fijos de celulares */
+  }
+
+  main {
+    max-width: 96%; /* Aprovecha casi todo el ancho de la pantalla móvil */
+    padding: 10px; /* Reduce el relleno interno */
+    border-radius: 15px; /* Suaviza las esquinas */
+  }
+
+  h1 {
+    font-size: 22px; /* Reduce el título principal para que no se desborde en celulares */
+  }
+
+  p, ol, ul {
+    max-width: 95%; /* Amplía el ancho de párrafos y listas en móviles */
+    font-size: 16px; /* Ajusta el tamaño de letra para lectura cómoda en pantalla chica */
   }
 }
+
