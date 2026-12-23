@@ -2,7 +2,7 @@ main {
   max-width: 80%; /* El contenedor principal ocupa hasta el 80% del ancho de la pantalla */
   margin: auto; /* Centra el bloque horizontalmente en la página */
   padding: 15px; /* Espacio interno de 15px en los cuatro lados */
-  background: rgb(62, 45, 67, 0.45); /* Fondo azul grisáceo con 45% de opacidad */
+  /*background: rgba(62, 45, 67, 0.45); /* Fondo azul grisáceo con 45% de opacidad */
   border-radius: 20px; /* Redondea las esquinas 20px */
 }
 
