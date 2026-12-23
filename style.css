@@ -115,17 +115,21 @@ li {
 
 /* Lista final de talles y colores */
 ul {
+  box-sizing: border-box; /* Hace que el padding y el borde se calculen DENTRO del ancho máximo */
   background: rgba(2, 2, 2, 0.31); /* Fondo oscuro con 31% de opacidad */
   color: #dfcb65; /* Color amarillo dorado para las viñetas */
-  font-size: 16px; /* Tamaño de letra (usa Open Sans en lugar de monospace para verse prolijo) */
-  padding: 15px 40px; /* Espacio interno vertical y horizontal */
+  font-size: 16px; /* Tamaño de letra */
+  padding: 15px 25px 15px 35px; /* Menos espacio a los costados para aprovechar la pantalla del celular */
   border: 1px solid #3b4ed6; /* Borde sólido de 1px color azul */
   border-radius: 12px; /* Redondea las esquinas 12px */
   box-shadow: 2px 2px 20px #615656; /* Sombra exterior grisácea */
   line-height: 1.5; /* Espacio entre renglones */
-  max-width: 80%; /* Ancho máximo del 80% */
-  width: max-content; /* Ajusta el ancho al contenido */
-  margin: 10px auto; /* 10px arriba/abajo y centrado horizontal */
+  
+  /* Control de tamaño responsivo */
+  width: fit-content; /* Se ajusta al contenido como max-content, pero permite que el texto baje de línea */
+  max-width: 92%; /* Nunca superará el 92% del ancho de la pantalla del teléfono */
+  margin: 10px auto; /* Centrado horizontal */
+  overflow-wrap: break-word; /* Evita que palabras muy largas rompan el borde */
 }
 
 /* Separador decorativo con líneas laterales */
